@@ -1,0 +1,13 @@
+{
+  "name": "microservice-rabbitmq",
+  "version": "1.0.0",
+  "description": "Node.js microservice with RabbitMQ message queue",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "amqplib": "^0.10.3"
+  }
+}
