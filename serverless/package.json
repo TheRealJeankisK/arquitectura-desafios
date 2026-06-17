@@ -1,0 +1,16 @@
+{
+  "name": "serverless-hello",
+  "version": "1.0.0",
+  "description": "Serverless Framework hello function with serverless-offline",
+  "main": "handler.js",
+  "scripts": {
+    "dev": "npx serverless offline --httpPort 3001"
+  },
+  "keywords": ["serverless", "offline"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serverless": "^3.39.0",
+    "serverless-offline": "^13.3.0"
+  }
+}
